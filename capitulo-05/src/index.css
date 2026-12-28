@@ -1,0 +1,14 @@
+/* Añadido: lo justo para leer los ejemplos */
+body {
+  font-family: system-ui, sans-serif;
+  line-height: 1.5;
+  max-width: 48rem;
+  margin: 0 auto;
+  padding: 1rem;
+}
+
+.btn { padding: 0.4rem 0.8rem; }
+.btn-activo { background: #0070f3; color: white; }
+.btn-inactivo { background: #ddd; }
+.btn-grande { font-size: 1.4rem; }
+.error { color: #b00020; }

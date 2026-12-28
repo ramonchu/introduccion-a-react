@@ -1,0 +1,8 @@
+// Capítulo 4 · Estructura del proyecto › El archivo App.tsx
+import './App.css'
+
+function App() {
+  return <h1>Hola desde React</h1>
+}
+
+export default App

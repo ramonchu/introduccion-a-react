@@ -1,0 +1,6 @@
+/* Capítulo 5 · JSX: HTML dentro de JavaScript › Estilizar componentes en JSX */
+/* src/Aviso.module.css */
+.aviso {
+  padding: 8px;
+  border: 1px solid #555;
+}

@@ -1,0 +1,5 @@
+/* Capítulo 11 · Navegación con Link › NavLink: el enlace que sabe dónde estás */
+/* src/components/Navegacion.module.css */
+.activo {
+  font-weight: bold;
+}
